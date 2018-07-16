@@ -7,7 +7,7 @@
 Summary:       Glob matching for javascript/node.js
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       2.3.5
-Release:       7%{?dist}
+Release:       8%{?dist}
 License:       MIT
 URL:           https://github.com/jonschlinkert/micromatch
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -45,6 +45,9 @@ cp -pr index.js lib package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.3.5-8
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Thu Mar 03 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.3.5-7
 - Remove redundant dependency
 
